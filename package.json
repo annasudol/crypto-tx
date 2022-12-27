@@ -4,9 +4,9 @@
   "description": "",
   "main": "next.config.js",
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
+    "dev": "node init && next dev",
+    "build": "node init && next build",
+    "start": "node init && next start",
     "lint": "next lint",
     "cy:open": "CYPRESS_REMOTE_DEBUGGING_PORT=9222 cypress open"
   },
